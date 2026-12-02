@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-exporter-otlp-proto-common" %}
-{% set version = "1.45.2" %}
+{% set version = "1.45.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_exporter_otlp_proto_common-{{ version }}.tar.gz
-  sha256: f1f2806f3f28ce7938033823e50934fcd91595a39de38e69a28a51e19f40fc6d
+  sha256: 5ddb45dd134ed63078f04f687de87959d20f8933248530f607b5e2d6fc6530c7
 
 build:
   noarch: python
